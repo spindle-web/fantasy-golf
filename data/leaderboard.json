@@ -6,7 +6,7 @@
     "current_round": 2,
     "status": "between_rounds"
   },
-  "last_updated": "2026-12-05T02:01:24.774631+00:00",
+  "last_updated": "2026-12-05T04:56:36.052944+00:00",
   "players": [
     {
       "id": "9478",
@@ -265,25 +265,9 @@
       "salary": 13000
     },
     {
-      "id": "4848",
-      "name": "Justin Thomas",
-      "position": "17",
-      "total": 2,
-      "today": -1,
-      "thru": "F",
-      "rounds": [
-        75,
-        71,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 14000
-    },
-    {
       "id": "4602673",
       "name": "Tom Kim",
-      "position": "18",
+      "position": "17",
       "total": 2,
       "today": 2,
       "thru": "F",
@@ -299,7 +283,7 @@
     {
       "id": "11378",
       "name": "Robert MacIntyre",
-      "position": "19",
+      "position": "18",
       "total": 2,
       "today": 3,
       "thru": "F",
@@ -313,9 +297,25 @@
       "salary": 17000
     },
     {
+      "id": "4848",
+      "name": "Justin Thomas",
+      "position": "20",
+      "total": 2,
+      "today": -1,
+      "thru": "F",
+      "rounds": [
+        75,
+        71,
+        null,
+        null
+      ],
+      "status": "active",
+      "salary": 14000
+    },
+    {
       "id": "462",
       "name": "Tiger Woods",
-      "position": "20",
+      "position": "19",
       "total": 8,
       "today": 3,
       "thru": "F",
