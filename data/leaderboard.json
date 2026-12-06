@@ -3,34 +3,18 @@
     "name": "Hero World Challenge",
     "id": "011",
     "course": "",
-    "current_round": 3,
-    "status": "between_rounds"
+    "current_round": 4,
+    "status": "in_progress"
   },
-  "last_updated": "2026-12-06T05:14:46.470335+00:00",
+  "last_updated": "2026-12-06T18:19:09.289057+00:00",
   "players": [
-    {
-      "id": "9938",
-      "name": "Sam Burns",
-      "position": "1",
-      "total": -14,
-      "today": -8,
-      "thru": "F",
-      "rounds": [
-        67,
-        71,
-        64,
-        null
-      ],
-      "status": "active",
-      "salary": 14500
-    },
     {
       "id": "9478",
       "name": "Scottie Scheffler",
-      "position": "2",
-      "total": -14,
-      "today": -4,
-      "thru": "F",
+      "position": "1",
+      "total": -16,
+      "today": -2,
+      "thru": "4",
       "rounds": [
         67,
         67,
@@ -41,12 +25,28 @@
       "salary": 18500
     },
     {
+      "id": "10140",
+      "name": "Xander Schauffele",
+      "position": "2",
+      "total": -15,
+      "today": -2,
+      "thru": "5",
+      "rounds": [
+        66,
+        69,
+        68,
+        null
+      ],
+      "status": "active",
+      "salary": 15000
+    },
+    {
       "id": "4425906",
       "name": "Cameron Young",
       "position": "3",
-      "total": -13,
-      "today": -8,
-      "thru": "F",
+      "total": -15,
+      "today": -2,
+      "thru": "4",
       "rounds": [
         70,
         69,
@@ -57,15 +57,31 @@
       "salary": 15000
     },
     {
-      "id": "9037",
-      "name": "Matt Fitzpatrick",
+      "id": "9938",
+      "name": "Sam Burns",
       "position": "4",
-      "total": -13,
-      "today": -6,
-      "thru": "F",
+      "total": -14,
+      "today": 0,
+      "thru": "4",
       "rounds": [
-        65,
-        72,
+        67,
+        71,
+        64,
+        null
+      ],
+      "status": "active",
+      "salary": 14500
+    },
+    {
+      "id": "7081",
+      "name": "Si Woo Kim",
+      "position": "5",
+      "total": -13,
+      "today": -1,
+      "thru": "5",
+      "rounds": [
+        70,
+        68,
         66,
         null
       ],
@@ -73,31 +89,15 @@
       "salary": 17000
     },
     {
-      "id": "10140",
-      "name": "Xander Schauffele",
-      "position": "5",
-      "total": -13,
-      "today": -4,
-      "thru": "F",
-      "rounds": [
-        66,
-        69,
-        68,
-        null
-      ],
-      "status": "active",
-      "salary": 15000
-    },
-    {
-      "id": "7081",
-      "name": "Si Woo Kim",
+      "id": "9037",
+      "name": "Matt Fitzpatrick",
       "position": "6",
-      "total": -12,
-      "today": -6,
-      "thru": "F",
+      "total": -13,
+      "today": 0,
+      "thru": "5",
       "rounds": [
-        70,
-        68,
+        65,
+        72,
         66,
         null
       ],
@@ -109,8 +109,8 @@
       "name": "J.J. Spaun",
       "position": "7",
       "total": -12,
-      "today": -4,
-      "thru": "F",
+      "today": 0,
+      "thru": "6",
       "rounds": [
         70,
         66,
@@ -121,60 +121,12 @@
       "salary": 17000
     },
     {
-      "id": "5054388",
-      "name": "Jacob Bridgeman",
-      "position": "8",
-      "total": -8,
-      "today": -3,
-      "thru": "F",
-      "rounds": [
-        74,
-        65,
-        69,
-        null
-      ],
-      "status": "active",
-      "salary": 11500
-    },
-    {
-      "id": "5076021",
-      "name": "Ryan Gerard",
-      "position": "9",
-      "total": -7,
-      "today": -4,
-      "thru": "F",
-      "rounds": [
-        71,
-        70,
-        68,
-        null
-      ],
-      "status": "active",
-      "salary": 10000
-    },
-    {
-      "id": "4513",
-      "name": "Keegan Bradley",
-      "position": "10",
-      "total": -6,
-      "today": -3,
-      "thru": "F",
-      "rounds": [
-        71,
-        70,
-        69,
-        null
-      ],
-      "status": "active",
-      "salary": 14000
-    },
-    {
       "id": "4921329",
       "name": "Michael Brennan",
-      "position": "11",
-      "total": -6,
-      "today": -3,
-      "thru": "F",
+      "position": "8",
+      "total": -8,
+      "today": -2,
+      "thru": "7",
       "rounds": [
         68,
         73,
@@ -185,12 +137,60 @@
       "salary": 11000
     },
     {
+      "id": "5076021",
+      "name": "Ryan Gerard",
+      "position": "9",
+      "total": -7,
+      "today": 0,
+      "thru": "7",
+      "rounds": [
+        71,
+        70,
+        68,
+        null
+      ],
+      "status": "active",
+      "salary": 10000
+    },
+    {
+      "id": "5054388",
+      "name": "Jacob Bridgeman",
+      "position": "10",
+      "total": -7,
+      "today": 1,
+      "thru": "6",
+      "rounds": [
+        74,
+        65,
+        69,
+        null
+      ],
+      "status": "active",
+      "salary": 11500
+    },
+    {
+      "id": "8961",
+      "name": "Sepp Straka",
+      "position": "11",
+      "total": -6,
+      "today": -2,
+      "thru": "10",
+      "rounds": [
+        71,
+        68,
+        73,
+        null
+      ],
+      "status": "active",
+      "salary": 17000
+    },
+    {
       "id": "5860",
       "name": "Hideki Matsuyama",
       "position": "12",
-      "total": -5,
-      "today": 1,
-      "thru": "F",
+      "total": -6,
+      "today": -1,
+      "thru": "8",
       "rounds": [
         69,
         69,
@@ -204,9 +204,9 @@
       "id": "4602673",
       "name": "Tom Kim",
       "position": "13",
-      "total": -4,
-      "today": -6,
-      "thru": "F",
+      "total": -5,
+      "today": -1,
+      "thru": "9",
       "rounds": [
         72,
         74,
@@ -217,12 +217,28 @@
       "salary": 5000
     },
     {
+      "id": "4513",
+      "name": "Keegan Bradley",
+      "position": "14",
+      "total": -5,
+      "today": 1,
+      "thru": "8",
+      "rounds": [
+        71,
+        70,
+        69,
+        null
+      ],
+      "status": "active",
+      "salary": 14000
+    },
+    {
       "id": "3702",
       "name": "Rickie Fowler",
-      "position": "14",
-      "total": -4,
-      "today": -2,
-      "thru": "F",
+      "position": "15",
+      "total": -3,
+      "today": 1,
+      "thru": "9",
       "rounds": [
         68,
         74,
@@ -233,44 +249,12 @@
       "salary": 17000
     },
     {
-      "id": "8961",
-      "name": "Sepp Straka",
-      "position": "15",
-      "total": -4,
-      "today": 1,
-      "thru": "F",
-      "rounds": [
-        71,
-        68,
-        73,
-        null
-      ],
-      "status": "active",
-      "salary": 17000
-    },
-    {
-      "id": "4419142",
-      "name": "Akshay Bhatia",
-      "position": "16",
-      "total": 0,
-      "today": 1,
-      "thru": "F",
-      "rounds": [
-        74,
-        69,
-        73,
-        null
-      ],
-      "status": "active",
-      "salary": 11500
-    },
-    {
       "id": "4690755",
       "name": "Chris Gotterup",
-      "position": "17",
-      "total": 0,
-      "today": 1,
-      "thru": "F",
+      "position": "16",
+      "total": -2,
+      "today": -2,
+      "thru": "12",
       "rounds": [
         73,
         70,
@@ -281,12 +265,28 @@
       "salary": 13000
     },
     {
+      "id": "4419142",
+      "name": "Akshay Bhatia",
+      "position": "17",
+      "total": -1,
+      "today": -1,
+      "thru": "10",
+      "rounds": [
+        74,
+        69,
+        73,
+        null
+      ],
+      "status": "active",
+      "salary": 11500
+    },
+    {
       "id": "11378",
       "name": "Robert MacIntyre",
       "position": "18",
-      "total": 3,
+      "total": 4,
       "today": 1,
-      "thru": "F",
+      "thru": "12",
       "rounds": [
         71,
         75,
@@ -300,9 +300,9 @@
       "id": "462",
       "name": "Tiger Woods",
       "position": "19",
-      "total": 9,
-      "today": 1,
-      "thru": "F",
+      "total": 11,
+      "today": 2,
+      "thru": "13",
       "rounds": [
         77,
         75,
