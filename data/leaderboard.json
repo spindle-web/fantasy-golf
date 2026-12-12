@@ -3,501 +3,21 @@
     "name": "PGA Tour Q-School presented by Korn Ferry",
     "id": "011",
     "course": "",
-    "current_round": 1,
+    "current_round": 2,
     "status": "between_rounds"
   },
-  "last_updated": "2026-12-11T12:46:39.878479+00:00",
+  "last_updated": "2026-12-12T02:55:08.727291+00:00",
   "players": [
-    {
-      "id": "4683965",
-      "name": "Travis Trace",
-      "position": "1",
-      "total": -6,
-      "today": -6,
-      "thru": "F",
-      "rounds": [
-        64,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "4691933",
-      "name": "John Pak",
-      "position": "2",
-      "total": -6,
-      "today": -6,
-      "thru": "F",
-      "rounds": [
-        64,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "5076011",
-      "name": "Adrien Dumont de Chassart",
-      "position": "3",
-      "total": -6,
-      "today": -6,
-      "thru": "F",
-      "rounds": [
-        64,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "4339409",
-      "name": "Noah Goodwin",
-      "position": "4",
-      "total": -5,
-      "today": -5,
-      "thru": "F",
-      "rounds": [
-        65,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "5317179",
-      "name": "Charlie Crockett",
-      "position": "5",
-      "total": -5,
-      "today": -5,
-      "thru": "F",
-      "rounds": [
-        65,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "5362051",
-      "name": "Luke Potter",
-      "position": "6",
-      "total": -5,
-      "today": -5,
-      "thru": "F",
-      "rounds": [
-        65,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "5692",
-      "name": "Peter Malnati",
-      "position": "7",
-      "total": -4,
-      "today": -4,
-      "thru": "F",
-      "rounds": [
-        66,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "4375977",
-      "name": "Pontus Nyholm",
-      "position": "8",
-      "total": -4,
-      "today": -4,
-      "thru": "F",
-      "rounds": [
-        66,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "4423323",
-      "name": "Dylan Wu",
-      "position": "9",
-      "total": -4,
-      "today": -4,
-      "thru": "F",
-      "rounds": [
-        66,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "4870467",
-      "name": "Chris Korte",
-      "position": "10",
-      "total": -4,
-      "today": -4,
-      "thru": "F",
-      "rounds": [
-        66,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "5724",
-      "name": "Chan Kim",
-      "position": "11",
-      "total": -4,
-      "today": -4,
-      "thru": "F",
-      "rounds": [
-        66,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "5075548",
-      "name": "Kensei Hirata",
-      "position": "12",
-      "total": -4,
-      "today": -4,
-      "thru": "F",
-      "rounds": [
-        66,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "5007905",
-      "name": "Logan McAllister",
-      "position": "13",
-      "total": -4,
-      "today": -4,
-      "thru": "F",
-      "rounds": [
-        66,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "10047",
-      "name": "Cole Hammer",
-      "position": "14",
-      "total": -3,
-      "today": -3,
-      "thru": "F",
-      "rounds": [
-        67,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "4372851",
-      "name": "Taylor Montgomery",
-      "position": "15",
-      "total": -3,
-      "today": -3,
-      "thru": "F",
-      "rounds": [
-        67,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "5296630",
-      "name": "Carson Bacha",
-      "position": "16",
-      "total": -3,
-      "today": -3,
-      "thru": "F",
-      "rounds": [
-        67,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "5351630",
-      "name": "William Sides",
-      "position": "17",
-      "total": -3,
-      "today": -3,
-      "thru": "F",
-      "rounds": [
-        67,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "5482073",
-      "name": "Ian Simon",
-      "position": "18",
-      "total": -3,
-      "today": -3,
-      "thru": "F",
-      "rounds": [
-        67,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "3980",
-      "name": "Patton Kizzire",
-      "position": "19",
-      "total": -3,
-      "today": -3,
-      "thru": "F",
-      "rounds": [
-        67,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "10596",
-      "name": "Matthieu Pavon",
-      "position": "20",
-      "total": -3,
-      "today": -3,
-      "thru": "F",
-      "rounds": [
-        67,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 7500
-    },
-    {
-      "id": "4700155",
-      "name": "Sanghun Shin",
-      "position": "21",
-      "total": -3,
-      "today": -3,
-      "thru": "F",
-      "rounds": [
-        67,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "4638",
-      "name": "Ben Martin",
-      "position": "22",
-      "total": -3,
-      "today": -3,
-      "thru": "F",
-      "rounds": [
-        67,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "5113382",
-      "name": "Brendon Jelley",
-      "position": "23",
-      "total": -3,
-      "today": -3,
-      "thru": "F",
-      "rounds": [
-        67,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "9144",
-      "name": "Justin Lower",
-      "position": "24",
-      "total": -3,
-      "today": -3,
-      "thru": "F",
-      "rounds": [
-        67,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "9127",
-      "name": "Adam Svensson",
-      "position": "25",
-      "total": -3,
-      "today": -3,
-      "thru": "F",
-      "rounds": [
-        67,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "11383",
-      "name": "Max McGreevy",
-      "position": "26",
-      "total": -3,
-      "today": -3,
-      "thru": "F",
-      "rounds": [
-        67,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "5289813",
-      "name": "Bryan Lee",
-      "position": "27",
-      "total": -3,
-      "today": -3,
-      "thru": "F",
-      "rounds": [
-        67,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "10793",
-      "name": "Thomas Rosenmueller",
-      "position": "28",
-      "total": -3,
-      "today": -3,
-      "thru": "F",
-      "rounds": [
-        67,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "5203535",
-      "name": "Jackson Van Paris",
-      "position": "29",
-      "total": -3,
-      "today": -3,
-      "thru": "F",
-      "rounds": [
-        67,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "5369407",
-      "name": "Justin Biwer",
-      "position": "30",
-      "total": -3,
-      "today": -3,
-      "thru": "F",
-      "rounds": [
-        67,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
     {
       "id": "10058",
       "name": "Davis Riley",
-      "position": "31",
-      "total": -3,
-      "today": -3,
+      "position": "1",
+      "total": -8,
+      "today": -5,
       "thru": "F",
       "rounds": [
         67,
-        null,
+        65,
         null,
         null
       ],
@@ -505,47 +25,15 @@
       "salary": 9000
     },
     {
-      "id": "4364735",
-      "name": "Joey Savoie",
-      "position": "32",
-      "total": -2,
+      "id": "4683965",
+      "name": "Travis Trace",
+      "position": "2",
+      "total": -8,
       "today": -2,
       "thru": "F",
       "rounds": [
+        64,
         68,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "5154188",
-      "name": "Caleb VanArragon",
-      "position": "33",
-      "total": -2,
-      "today": -2,
-      "thru": "F",
-      "rounds": [
-        68,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "10195",
-      "name": "Julian Suri",
-      "position": "34",
-      "total": -2,
-      "today": -2,
-      "thru": "F",
-      "rounds": [
-        68,
-        null,
         null,
         null
       ],
@@ -555,13 +43,13 @@
     {
       "id": "11385",
       "name": "Rico Hoey",
-      "position": "35",
-      "total": -2,
-      "today": -2,
+      "position": "3",
+      "total": -7,
+      "today": -5,
       "thru": "F",
       "rounds": [
         68,
-        null,
+        65,
         null,
         null
       ],
@@ -569,143 +57,15 @@
       "salary": 8500
     },
     {
-      "id": "4361934",
-      "name": "John VanDerLaan",
-      "position": "36",
-      "total": -2,
-      "today": -2,
+      "id": "5218150",
+      "name": "John Marshall Butler",
+      "position": "4",
+      "total": -6,
+      "today": -5,
       "thru": "F",
       "rounds": [
-        68,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "5291810",
-      "name": "Drew Goodman",
-      "position": "37",
-      "total": -2,
-      "today": -2,
-      "thru": "F",
-      "rounds": [
-        68,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "4565482",
-      "name": "Will Gordon",
-      "position": "38",
-      "total": -2,
-      "today": -2,
-      "thru": "F",
-      "rounds": [
-        68,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "5223194",
-      "name": "Jack Lundin",
-      "position": "39",
-      "total": -2,
-      "today": -2,
-      "thru": "F",
-      "rounds": [
-        68,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "5326067",
-      "name": "Jake Peacock",
-      "position": "40",
-      "total": -2,
-      "today": -2,
-      "thru": "F",
-      "rounds": [
-        68,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "5075306",
-      "name": "Trent Phillips",
-      "position": "41",
-      "total": -2,
-      "today": -2,
-      "thru": "F",
-      "rounds": [
-        68,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "5270693",
-      "name": "Patrick Sheehan",
-      "position": "42",
-      "total": -2,
-      "today": -2,
-      "thru": "F",
-      "rounds": [
-        68,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "5136186",
-      "name": "Nick Gabrelcik",
-      "position": "43",
-      "total": -2,
-      "today": -2,
-      "thru": "F",
-      "rounds": [
-        68,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "9951",
-      "name": "Carl Yuan",
-      "position": "44",
-      "total": -2,
-      "today": -2,
-      "thru": "F",
-      "rounds": [
-        68,
-        null,
+        69,
+        65,
         null,
         null
       ],
@@ -715,13 +75,205 @@
     {
       "id": "5234018",
       "name": "Thomas Ponder",
-      "position": "45",
-      "total": -2,
+      "position": "5",
+      "total": -6,
+      "today": -4,
+      "thru": "F",
+      "rounds": [
+        68,
+        66,
+        null,
+        null
+      ],
+      "status": "active",
+      "salary": 5000
+    },
+    {
+      "id": "5289813",
+      "name": "Bryan Lee",
+      "position": "6",
+      "total": -6,
+      "today": -3,
+      "thru": "F",
+      "rounds": [
+        67,
+        67,
+        null,
+        null
+      ],
+      "status": "active",
+      "salary": 5000
+    },
+    {
+      "id": "5362051",
+      "name": "Luke Potter",
+      "position": "7",
+      "total": -6,
+      "today": -1,
+      "thru": "F",
+      "rounds": [
+        65,
+        69,
+        null,
+        null
+      ],
+      "status": "active",
+      "salary": 5000
+    },
+    {
+      "id": "5076011",
+      "name": "Adrien Dumont de Chassart",
+      "position": "8",
+      "total": -6,
+      "today": 0,
+      "thru": "F",
+      "rounds": [
+        64,
+        70,
+        null,
+        null
+      ],
+      "status": "active",
+      "salary": 5000
+    },
+    {
+      "id": "4691933",
+      "name": "John Pak",
+      "position": "9",
+      "total": -6,
+      "today": 0,
+      "thru": "F",
+      "rounds": [
+        64,
+        70,
+        null,
+        null
+      ],
+      "status": "active",
+      "salary": 5000
+    },
+    {
+      "id": "1626",
+      "name": "Bronson Burgoon",
+      "position": "10",
+      "total": -5,
+      "today": -4,
+      "thru": "F",
+      "rounds": [
+        69,
+        66,
+        null,
+        null
+      ],
+      "status": "active",
+      "salary": 5000
+    },
+    {
+      "id": "5268628",
+      "name": "Matthew Watkins",
+      "position": "11",
+      "total": -5,
+      "today": -4,
+      "thru": "F",
+      "rounds": [
+        69,
+        66,
+        null,
+        null
+      ],
+      "status": "active",
+      "salary": 5000
+    },
+    {
+      "id": "5369407",
+      "name": "Justin Biwer",
+      "position": "12",
+      "total": -5,
+      "today": -2,
+      "thru": "F",
+      "rounds": [
+        67,
+        68,
+        null,
+        null
+      ],
+      "status": "active",
+      "salary": 5000
+    },
+    {
+      "id": "4372851",
+      "name": "Taylor Montgomery",
+      "position": "13",
+      "total": -5,
+      "today": -2,
+      "thru": "F",
+      "rounds": [
+        67,
+        68,
+        null,
+        null
+      ],
+      "status": "active",
+      "salary": 5000
+    },
+    {
+      "id": "4375977",
+      "name": "Pontus Nyholm",
+      "position": "14",
+      "total": -5,
+      "today": -1,
+      "thru": "F",
+      "rounds": [
+        66,
+        69,
+        null,
+        null
+      ],
+      "status": "active",
+      "salary": 5000
+    },
+    {
+      "id": "4339409",
+      "name": "Noah Goodwin",
+      "position": "15",
+      "total": -5,
+      "today": 0,
+      "thru": "F",
+      "rounds": [
+        65,
+        70,
+        null,
+        null
+      ],
+      "status": "active",
+      "salary": 5000
+    },
+    {
+      "id": "5294238",
+      "name": "Anthony Delisanti",
+      "position": "16",
+      "total": -4,
+      "today": -3,
+      "thru": "F",
+      "rounds": [
+        69,
+        67,
+        null,
+        null
+      ],
+      "status": "active",
+      "salary": 5000
+    },
+    {
+      "id": "4361934",
+      "name": "John VanDerLaan",
+      "position": "17",
+      "total": -4,
       "today": -2,
       "thru": "F",
       "rounds": [
         68,
-        null,
+        68,
         null,
         null
       ],
@@ -729,15 +281,15 @@
       "salary": 5000
     },
     {
-      "id": "5310546",
-      "name": "Brett Roberts",
-      "position": "46",
-      "total": -2,
+      "id": "5291810",
+      "name": "Drew Goodman",
+      "position": "18",
+      "total": -4,
       "today": -2,
       "thru": "F",
       "rounds": [
         68,
-        null,
+        68,
         null,
         null
       ],
@@ -745,127 +297,175 @@
       "salary": 5000
     },
     {
-      "id": "5364557",
-      "name": "Ryan Voois",
-      "position": "47",
-      "total": -2,
+      "id": "9127",
+      "name": "Adam Svensson",
+      "position": "19",
+      "total": -4,
+      "today": -1,
+      "thru": "F",
+      "rounds": [
+        67,
+        69,
+        null,
+        null
+      ],
+      "status": "active",
+      "salary": 5000
+    },
+    {
+      "id": "5203535",
+      "name": "Jackson Van Paris",
+      "position": "20",
+      "total": -4,
+      "today": -1,
+      "thru": "F",
+      "rounds": [
+        67,
+        69,
+        null,
+        null
+      ],
+      "status": "active",
+      "salary": 5000
+    },
+    {
+      "id": "4638",
+      "name": "Ben Martin",
+      "position": "21",
+      "total": -4,
+      "today": -1,
+      "thru": "F",
+      "rounds": [
+        67,
+        69,
+        null,
+        null
+      ],
+      "status": "active",
+      "salary": 5000
+    },
+    {
+      "id": "5724",
+      "name": "Chan Kim",
+      "position": "22",
+      "total": -4,
+      "today": 0,
+      "thru": "F",
+      "rounds": [
+        66,
+        70,
+        null,
+        null
+      ],
+      "status": "active",
+      "salary": 5000
+    },
+    {
+      "id": "5692",
+      "name": "Peter Malnati",
+      "position": "23",
+      "total": -4,
+      "today": 0,
+      "thru": "F",
+      "rounds": [
+        66,
+        70,
+        null,
+        null
+      ],
+      "status": "active",
+      "salary": 5000
+    },
+    {
+      "id": "4423323",
+      "name": "Dylan Wu",
+      "position": "24",
+      "total": -4,
+      "today": 0,
+      "thru": "F",
+      "rounds": [
+        66,
+        70,
+        null,
+        null
+      ],
+      "status": "active",
+      "salary": 5000
+    },
+    {
+      "id": "5482077",
+      "name": "Paul Chang",
+      "position": "25",
+      "total": -3,
+      "today": -4,
+      "thru": "F",
+      "rounds": [
+        71,
+        66,
+        null,
+        null
+      ],
+      "status": "active",
+      "salary": 5000
+    },
+    {
+      "id": "11333",
+      "name": "Greyson Sigg",
+      "position": "26",
+      "total": -3,
+      "today": -4,
+      "thru": "F",
+      "rounds": [
+        71,
+        66,
+        null,
+        null
+      ],
+      "status": "active",
+      "salary": 5000
+    },
+    {
+      "id": "5327842",
+      "name": "Quentin Debove",
+      "position": "27",
+      "total": -3,
+      "today": -3,
+      "thru": "F",
+      "rounds": [
+        70,
+        67,
+        null,
+        null
+      ],
+      "status": "active",
+      "salary": 5000
+    },
+    {
+      "id": "4408319",
+      "name": "Danny Walker",
+      "position": "28",
+      "total": -3,
+      "today": -3,
+      "thru": "F",
+      "rounds": [
+        70,
+        67,
+        null,
+        null
+      ],
+      "status": "active",
+      "salary": 5000
+    },
+    {
+      "id": "10588",
+      "name": "Jeremy Paul",
+      "position": "29",
+      "total": -3,
       "today": -2,
       "thru": "F",
       "rounds": [
+        69,
         68,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "4375973",
-      "name": "Tim Widing",
-      "position": "48",
-      "total": -2,
-      "today": -2,
-      "thru": "F",
-      "rounds": [
-        68,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "5125010",
-      "name": "Joey Vrzich",
-      "position": "49",
-      "total": -2,
-      "today": -2,
-      "thru": "F",
-      "rounds": [
-        68,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "5878",
-      "name": "Tommy Cocha",
-      "position": "50",
-      "total": -1,
-      "today": -1,
-      "thru": "F",
-      "rounds": [
-        69,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "4708134",
-      "name": "Quade Cummins",
-      "position": "51",
-      "total": -1,
-      "today": -1,
-      "thru": "F",
-      "rounds": [
-        69,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "5218150",
-      "name": "John Marshall Butler",
-      "position": "52",
-      "total": -1,
-      "today": -1,
-      "thru": "F",
-      "rounds": [
-        69,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "5404309",
-      "name": "Daniel Sv\u00e4rd",
-      "position": "53",
-      "total": -1,
-      "today": -1,
-      "thru": "F",
-      "rounds": [
-        69,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "2283",
-      "name": "Brice Garnett",
-      "position": "54",
-      "total": -1,
-      "today": -1,
-      "thru": "F",
-      "rounds": [
-        69,
-        null,
         null,
         null
       ],
@@ -875,13 +475,413 @@
     {
       "id": "4904292",
       "name": "Brandon Hoelzer",
+      "position": "30",
+      "total": -3,
+      "today": -2,
+      "thru": "F",
+      "rounds": [
+        69,
+        68,
+        null,
+        null
+      ],
+      "status": "active",
+      "salary": 5000
+    },
+    {
+      "id": "5075306",
+      "name": "Trent Phillips",
+      "position": "31",
+      "total": -3,
+      "today": -1,
+      "thru": "F",
+      "rounds": [
+        68,
+        69,
+        null,
+        null
+      ],
+      "status": "active",
+      "salary": 5000
+    },
+    {
+      "id": "5310546",
+      "name": "Brett Roberts",
+      "position": "32",
+      "total": -3,
+      "today": -1,
+      "thru": "F",
+      "rounds": [
+        68,
+        69,
+        null,
+        null
+      ],
+      "status": "active",
+      "salary": 5000
+    },
+    {
+      "id": "5364557",
+      "name": "Ryan Voois",
+      "position": "33",
+      "total": -3,
+      "today": -1,
+      "thru": "F",
+      "rounds": [
+        68,
+        69,
+        null,
+        null
+      ],
+      "status": "active",
+      "salary": 5000
+    },
+    {
+      "id": "4375973",
+      "name": "Tim Widing",
+      "position": "34",
+      "total": -3,
+      "today": -1,
+      "thru": "F",
+      "rounds": [
+        68,
+        69,
+        null,
+        null
+      ],
+      "status": "active",
+      "salary": 5000
+    },
+    {
+      "id": "9144",
+      "name": "Justin Lower",
+      "position": "35",
+      "total": -3,
+      "today": 0,
+      "thru": "F",
+      "rounds": [
+        67,
+        70,
+        null,
+        null
+      ],
+      "status": "active",
+      "salary": 5000
+    },
+    {
+      "id": "5113382",
+      "name": "Brendon Jelley",
+      "position": "36",
+      "total": -3,
+      "today": 0,
+      "thru": "F",
+      "rounds": [
+        67,
+        70,
+        null,
+        null
+      ],
+      "status": "active",
+      "salary": 5000
+    },
+    {
+      "id": "5075652",
+      "name": "A.J. Ewart",
+      "position": "37",
+      "total": -2,
+      "today": -5,
+      "thru": "F",
+      "rounds": [
+        73,
+        65,
+        null,
+        null
+      ],
+      "status": "active",
+      "salary": 5000
+    },
+    {
+      "id": "11387",
+      "name": "Hank Lebioda",
+      "position": "38",
+      "total": -2,
+      "today": -4,
+      "thru": "F",
+      "rounds": [
+        72,
+        66,
+        null,
+        null
+      ],
+      "status": "active",
+      "salary": 5000
+    },
+    {
+      "id": "4570136",
+      "name": "Nicolo Galletti",
+      "position": "39",
+      "total": -2,
+      "today": -4,
+      "thru": "F",
+      "rounds": [
+        72,
+        66,
+        null,
+        null
+      ],
+      "status": "active",
+      "salary": 5000
+    },
+    {
+      "id": "5291812",
+      "name": "Charlie Nikitas",
+      "position": "40",
+      "total": -2,
+      "today": -2,
+      "thru": "F",
+      "rounds": [
+        70,
+        68,
+        null,
+        null
+      ],
+      "status": "active",
+      "salary": 5000
+    },
+    {
+      "id": "5878",
+      "name": "Tommy Cocha",
+      "position": "41",
+      "total": -2,
+      "today": -1,
+      "thru": "F",
+      "rounds": [
+        69,
+        69,
+        null,
+        null
+      ],
+      "status": "active",
+      "salary": 5000
+    },
+    {
+      "id": "2283",
+      "name": "Brice Garnett",
+      "position": "42",
+      "total": -2,
+      "today": -1,
+      "thru": "F",
+      "rounds": [
+        69,
+        69,
+        null,
+        null
+      ],
+      "status": "active",
+      "salary": 5000
+    },
+    {
+      "id": "4565482",
+      "name": "Will Gordon",
+      "position": "43",
+      "total": -2,
+      "today": 0,
+      "thru": "F",
+      "rounds": [
+        68,
+        70,
+        null,
+        null
+      ],
+      "status": "active",
+      "salary": 5000
+    },
+    {
+      "id": "11383",
+      "name": "Max McGreevy",
+      "position": "44",
+      "total": -2,
+      "today": 1,
+      "thru": "F",
+      "rounds": [
+        67,
+        71,
+        null,
+        null
+      ],
+      "status": "active",
+      "salary": 5000
+    },
+    {
+      "id": "10793",
+      "name": "Thomas Rosenmueller",
+      "position": "45",
+      "total": -2,
+      "today": 1,
+      "thru": "F",
+      "rounds": [
+        67,
+        71,
+        null,
+        null
+      ],
+      "status": "active",
+      "salary": 5000
+    },
+    {
+      "id": "10047",
+      "name": "Cole Hammer",
+      "position": "46",
+      "total": -2,
+      "today": 1,
+      "thru": "F",
+      "rounds": [
+        67,
+        71,
+        null,
+        null
+      ],
+      "status": "active",
+      "salary": 5000
+    },
+    {
+      "id": "5351630",
+      "name": "William Sides",
+      "position": "47",
+      "total": -2,
+      "today": 1,
+      "thru": "F",
+      "rounds": [
+        67,
+        71,
+        null,
+        null
+      ],
+      "status": "active",
+      "salary": 5000
+    },
+    {
+      "id": "5482073",
+      "name": "Ian Simon",
+      "position": "48",
+      "total": -2,
+      "today": 1,
+      "thru": "F",
+      "rounds": [
+        67,
+        71,
+        null,
+        null
+      ],
+      "status": "active",
+      "salary": 5000
+    },
+    {
+      "id": "10596",
+      "name": "Matthieu Pavon",
+      "position": "49",
+      "total": -2,
+      "today": 1,
+      "thru": "F",
+      "rounds": [
+        67,
+        71,
+        null,
+        null
+      ],
+      "status": "active",
+      "salary": 7500
+    },
+    {
+      "id": "5007905",
+      "name": "Logan McAllister",
+      "position": "50",
+      "total": -2,
+      "today": 2,
+      "thru": "F",
+      "rounds": [
+        66,
+        72,
+        null,
+        null
+      ],
+      "status": "active",
+      "salary": 5000
+    },
+    {
+      "id": "5317179",
+      "name": "Charlie Crockett",
+      "position": "51",
+      "total": -2,
+      "today": 3,
+      "thru": "F",
+      "rounds": [
+        65,
+        73,
+        null,
+        null
+      ],
+      "status": "active",
+      "salary": 5000
+    },
+    {
+      "id": "10933",
+      "name": "Trevor Cone",
+      "position": "52",
+      "total": -1,
+      "today": -2,
+      "thru": "F",
+      "rounds": [
+        71,
+        68,
+        null,
+        null
+      ],
+      "status": "active",
+      "salary": 5000
+    },
+    {
+      "id": "11105",
+      "name": "Kyle Westmoreland",
+      "position": "53",
+      "total": -1,
+      "today": -2,
+      "thru": "F",
+      "rounds": [
+        71,
+        68,
+        null,
+        null
+      ],
+      "status": "active",
+      "salary": 5000
+    },
+    {
+      "id": "5362052",
+      "name": "Jase Summy",
+      "position": "54",
+      "total": -1,
+      "today": -1,
+      "thru": "F",
+      "rounds": [
+        70,
+        69,
+        null,
+        null
+      ],
+      "status": "active",
+      "salary": 5000
+    },
+    {
+      "id": "5132256",
+      "name": "Ben Carr",
       "position": "55",
       "total": -1,
       "today": -1,
       "thru": "F",
       "rounds": [
+        70,
         69,
-        null,
         null,
         null
       ],
@@ -889,15 +889,15 @@
       "salary": 5000
     },
     {
-      "id": "5070143",
-      "name": "Christiaan Maas",
+      "id": "5293151",
+      "name": "Sangha Park",
       "position": "56",
       "total": -1,
       "today": -1,
       "thru": "F",
       "rounds": [
+        70,
         69,
-        null,
         null,
         null
       ],
@@ -905,15 +905,15 @@
       "salary": 5000
     },
     {
-      "id": "10990",
-      "name": "Jimmy Stanger",
+      "id": "6090",
+      "name": "Roger Sloan",
       "position": "57",
       "total": -1,
       "today": -1,
       "thru": "F",
       "rounds": [
+        70,
         69,
-        null,
         null,
         null
       ],
@@ -925,27 +925,11 @@
       "name": "Kevin Velo",
       "position": "58",
       "total": -1,
-      "today": -1,
+      "today": 0,
       "thru": "F",
       "rounds": [
         69,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "5174454",
-      "name": "Ford Clegg",
-      "position": "59",
-      "total": -1,
-      "today": -1,
-      "thru": "F",
-      "rounds": [
-        69,
-        null,
+        70,
         null,
         null
       ],
@@ -955,13 +939,29 @@
     {
       "id": "5482075",
       "name": "Jackson Chandler",
+      "position": "59",
+      "total": -1,
+      "today": 0,
+      "thru": "F",
+      "rounds": [
+        69,
+        70,
+        null,
+        null
+      ],
+      "status": "active",
+      "salary": 5000
+    },
+    {
+      "id": "9951",
+      "name": "Carl Yuan",
       "position": "60",
       "total": -1,
-      "today": -1,
+      "today": 1,
       "thru": "F",
       "rounds": [
-        69,
-        null,
+        68,
+        71,
         null,
         null
       ],
@@ -969,15 +969,15 @@
       "salary": 5000
     },
     {
-      "id": "5215038",
-      "name": "Jackson Buchanan",
+      "id": "5154188",
+      "name": "Caleb VanArragon",
       "position": "61",
       "total": -1,
-      "today": -1,
+      "today": 1,
       "thru": "F",
       "rounds": [
-        69,
-        null,
+        68,
+        71,
         null,
         null
       ],
@@ -985,15 +985,15 @@
       "salary": 5000
     },
     {
-      "id": "5294238",
-      "name": "Anthony Delisanti",
+      "id": "5075548",
+      "name": "Kensei Hirata",
       "position": "62",
       "total": -1,
-      "today": -1,
+      "today": 3,
       "thru": "F",
       "rounds": [
-        69,
-        null,
+        66,
+        73,
         null,
         null
       ],
@@ -1001,31 +1001,31 @@
       "salary": 5000
     },
     {
-      "id": "5482071",
-      "name": "William Love",
+      "id": "10863",
+      "name": "Cam Davis",
       "position": "63",
-      "total": -1,
-      "today": -1,
+      "total": 0,
+      "today": -4,
       "thru": "F",
       "rounds": [
-        69,
-        null,
+        74,
+        66,
         null,
         null
       ],
       "status": "active",
-      "salary": 5000
+      "salary": 9000
     },
     {
-      "id": "5144000",
-      "name": "Ryan Cole",
+      "id": "11214",
+      "name": "Drew Nesbitt",
       "position": "64",
-      "total": -1,
-      "today": -1,
+      "total": 0,
+      "today": -2,
       "thru": "F",
       "rounds": [
-        69,
-        null,
+        72,
+        68,
         null,
         null
       ],
@@ -1033,15 +1033,15 @@
       "salary": 5000
     },
     {
-      "id": "10996",
-      "name": "Will Cannon",
+      "id": "4047",
+      "name": "Ryo Ishikawa",
       "position": "65",
-      "total": -1,
+      "total": 0,
       "today": -1,
       "thru": "F",
       "rounds": [
+        71,
         69,
-        null,
         null,
         null
       ],
@@ -1049,15 +1049,15 @@
       "salary": 5000
     },
     {
-      "id": "1626",
-      "name": "Bronson Burgoon",
+      "id": "3793",
+      "name": "Kevin Tway",
       "position": "66",
-      "total": -1,
+      "total": 0,
       "today": -1,
       "thru": "F",
       "rounds": [
+        71,
         69,
-        null,
         null,
         null
       ],
@@ -1065,15 +1065,15 @@
       "salary": 5000
     },
     {
-      "id": "10588",
-      "name": "Jeremy Paul",
+      "id": "4594413",
+      "name": "Jinichiro Kozuma",
       "position": "67",
-      "total": -1,
+      "total": 0,
       "today": -1,
       "thru": "F",
       "rounds": [
+        71,
         69,
-        null,
         null,
         null
       ],
@@ -1081,15 +1081,15 @@
       "salary": 5000
     },
     {
-      "id": "4408315",
-      "name": "Vince Whaley",
+      "id": "4618114",
+      "name": "Chandler Blanchet",
       "position": "68",
-      "total": -1,
+      "total": 0,
       "today": -1,
       "thru": "F",
       "rounds": [
+        71,
         69,
-        null,
         null,
         null
       ],
@@ -1097,15 +1097,15 @@
       "salary": 5000
     },
     {
-      "id": "5196948",
-      "name": "Felipe Alvarez",
+      "id": "9600",
+      "name": "Paul Peterson",
       "position": "69",
-      "total": -1,
+      "total": 0,
       "today": -1,
       "thru": "F",
       "rounds": [
+        71,
         69,
-        null,
         null,
         null
       ],
@@ -1113,255 +1113,31 @@
       "salary": 5000
     },
     {
-      "id": "5454888",
-      "name": "Seonghyeon An",
+      "id": "5548",
+      "name": "Adam Hadwin",
       "position": "70",
-      "total": -1,
+      "total": 0,
       "today": -1,
       "thru": "F",
       "rounds": [
+        71,
         69,
-        null,
         null,
         null
       ],
       "status": "active",
-      "salary": 5000
+      "salary": 8000
     },
     {
-      "id": "5268628",
-      "name": "Matthew Watkins",
+      "id": "4918119",
+      "name": "\u00c9tienne Papineau",
       "position": "71",
-      "total": -1,
+      "total": 0,
       "today": -1,
       "thru": "F",
       "rounds": [
+        71,
         69,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "7156",
-      "name": "Jorge Fern\u00e1ndez Vald\u00e9s",
-      "position": "72",
-      "total": -1,
-      "today": -1,
-      "thru": "F",
-      "rounds": [
-        69,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "5327842",
-      "name": "Quentin Debove",
-      "position": "73",
-      "total": 0,
-      "today": 0,
-      "thru": "F",
-      "rounds": [
-        70,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "10562",
-      "name": "Hayden Springer",
-      "position": "74",
-      "total": 0,
-      "today": 0,
-      "thru": "F",
-      "rounds": [
-        70,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "4408319",
-      "name": "Danny Walker",
-      "position": "75",
-      "total": 0,
-      "today": 0,
-      "thru": "F",
-      "rounds": [
-        70,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "5482074",
-      "name": "Alejandro Alonso",
-      "position": "76",
-      "total": 0,
-      "today": 0,
-      "thru": "F",
-      "rounds": [
-        70,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "4267",
-      "name": "S.Y. Noh",
-      "position": "77",
-      "total": 0,
-      "today": 0,
-      "thru": "F",
-      "rounds": [
-        70,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "11342",
-      "name": "Harrison Endycott",
-      "position": "78",
-      "total": 0,
-      "today": 0,
-      "thru": "F",
-      "rounds": [
-        70,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "5293151",
-      "name": "Sangha Park",
-      "position": "79",
-      "total": 0,
-      "today": 0,
-      "thru": "F",
-      "rounds": [
-        70,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "6090",
-      "name": "Roger Sloan",
-      "position": "80",
-      "total": 0,
-      "today": 0,
-      "thru": "F",
-      "rounds": [
-        70,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "5215039",
-      "name": "Luke Clanton",
-      "position": "81",
-      "total": 0,
-      "today": 0,
-      "thru": "F",
-      "rounds": [
-        70,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "3683",
-      "name": "Rafael Campos",
-      "position": "82",
-      "total": 0,
-      "today": 0,
-      "thru": "F",
-      "rounds": [
-        70,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "4408318",
-      "name": "Jeffrey Kang",
-      "position": "83",
-      "total": 0,
-      "today": 0,
-      "thru": "F",
-      "rounds": [
-        70,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "4844",
-      "name": "Harry Higgs",
-      "position": "84",
-      "total": 0,
-      "today": 0,
-      "thru": "F",
-      "rounds": [
-        70,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "5362052",
-      "name": "Jase Summy",
-      "position": "85",
-      "total": 0,
-      "today": 0,
-      "thru": "F",
-      "rounds": [
-        70,
-        null,
         null,
         null
       ],
@@ -1371,93 +1147,13 @@
     {
       "id": "4410612",
       "name": "Takumi Kanaya",
-      "position": "86",
+      "position": "72",
       "total": 0,
       "today": 0,
       "thru": "F",
       "rounds": [
         70,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "4699329",
-      "name": "Jesper Svensson",
-      "position": "87",
-      "total": 0,
-      "today": 0,
-      "thru": "F",
-      "rounds": [
         70,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "4935264",
-      "name": "Mitchell Meissner",
-      "position": "88",
-      "total": 0,
-      "today": 0,
-      "thru": "F",
-      "rounds": [
-        70,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "5132256",
-      "name": "Ben Carr",
-      "position": "89",
-      "total": 0,
-      "today": 0,
-      "thru": "F",
-      "rounds": [
-        70,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "5289820",
-      "name": "Sebastian Moss",
-      "position": "90",
-      "total": 0,
-      "today": 0,
-      "thru": "F",
-      "rounds": [
-        70,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "769",
-      "name": "Chez Reavie",
-      "position": "91",
-      "total": 0,
-      "today": 0,
-      "thru": "F",
-      "rounds": [
-        70,
-        null,
         null,
         null
       ],
@@ -1467,13 +1163,13 @@
     {
       "id": "9531",
       "name": "Robby Shelton",
-      "position": "92",
+      "position": "73",
       "total": 0,
       "today": 0,
       "thru": "F",
       "rounds": [
         70,
-        null,
+        70,
         null,
         null
       ],
@@ -1483,13 +1179,13 @@
     {
       "id": "5902",
       "name": "Joseph Bramlett",
-      "position": "93",
+      "position": "74",
       "total": 0,
       "today": 0,
       "thru": "F",
       "rounds": [
         70,
-        null,
+        70,
         null,
         null
       ],
@@ -1497,15 +1193,15 @@
       "salary": 5000
     },
     {
-      "id": "4832045",
-      "name": "Cameron Tankersley",
-      "position": "94",
+      "id": "10562",
+      "name": "Hayden Springer",
+      "position": "75",
       "total": 0,
       "today": 0,
       "thru": "F",
       "rounds": [
         70,
-        null,
+        70,
         null,
         null
       ],
@@ -1513,15 +1209,15 @@
       "salary": 5000
     },
     {
-      "id": "5291812",
-      "name": "Charlie Nikitas",
-      "position": "95",
+      "id": "11342",
+      "name": "Harrison Endycott",
+      "position": "76",
       "total": 0,
       "today": 0,
       "thru": "F",
       "rounds": [
         70,
-        null,
+        70,
         null,
         null
       ],
@@ -1529,8 +1225,104 @@
       "salary": 5000
     },
     {
-      "id": "10577",
-      "name": "Aaron Wise",
+      "id": "5454888",
+      "name": "Seonghyeon An",
+      "position": "77",
+      "total": 0,
+      "today": 1,
+      "thru": "F",
+      "rounds": [
+        69,
+        71,
+        null,
+        null
+      ],
+      "status": "active",
+      "salary": 5000
+    },
+    {
+      "id": "7156",
+      "name": "Jorge Fern\u00e1ndez Vald\u00e9s",
+      "position": "78",
+      "total": 0,
+      "today": 1,
+      "thru": "F",
+      "rounds": [
+        69,
+        71,
+        null,
+        null
+      ],
+      "status": "active",
+      "salary": 5000
+    },
+    {
+      "id": "10990",
+      "name": "Jimmy Stanger",
+      "position": "79",
+      "total": 0,
+      "today": 1,
+      "thru": "F",
+      "rounds": [
+        69,
+        71,
+        null,
+        null
+      ],
+      "status": "active",
+      "salary": 5000
+    },
+    {
+      "id": "5482071",
+      "name": "William Love",
+      "position": "80",
+      "total": 0,
+      "today": 1,
+      "thru": "F",
+      "rounds": [
+        69,
+        71,
+        null,
+        null
+      ],
+      "status": "active",
+      "salary": 5000
+    },
+    {
+      "id": "5270693",
+      "name": "Patrick Sheehan",
+      "position": "81",
+      "total": 0,
+      "today": 2,
+      "thru": "F",
+      "rounds": [
+        68,
+        72,
+        null,
+        null
+      ],
+      "status": "active",
+      "salary": 5000
+    },
+    {
+      "id": "5296630",
+      "name": "Carson Bacha",
+      "position": "82",
+      "total": 0,
+      "today": 3,
+      "thru": "F",
+      "rounds": [
+        67,
+        73,
+        null,
+        null
+      ],
+      "status": "active",
+      "salary": 5000
+    },
+    {
+      "id": "10469",
+      "name": "Frankie Capan III",
       "position": "160",
       "total": 0,
       "today": null,
@@ -1545,1043 +1337,1251 @@
       "salary": 5000
     },
     {
-      "id": "10469",
-      "name": "Frankie Capan III",
-      "position": "161",
-      "total": 0,
-      "today": null,
-      "thru": "--",
+      "id": "5147936",
+      "name": "Chad Sewell",
+      "position": "83",
+      "total": 1,
+      "today": -1,
+      "thru": "F",
       "rounds": [
-        null,
-        null,
+        72,
+        69,
         null,
         null
       ],
-      "status": "active",
+      "status": "cut",
       "salary": 5000
     },
     {
-      "id": "3793",
-      "name": "Kevin Tway",
-      "position": "96",
+      "id": "5293234",
+      "name": "Filip Jakubcik",
+      "position": "84",
       "total": 1,
-      "today": 1,
+      "today": -1,
       "thru": "F",
       "rounds": [
-        71,
-        null,
+        72,
+        69,
         null,
         null
       ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "4358081",
-      "name": "Alejandro Tosti",
-      "position": "97",
-      "total": 1,
-      "today": 1,
-      "thru": "F",
-      "rounds": [
-        71,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "11333",
-      "name": "Greyson Sigg",
-      "position": "98",
-      "total": 1,
-      "today": 1,
-      "thru": "F",
-      "rounds": [
-        71,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "4594413",
-      "name": "Jinichiro Kozuma",
-      "position": "99",
-      "total": 1,
-      "today": 1,
-      "thru": "F",
-      "rounds": [
-        71,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "4618114",
-      "name": "Chandler Blanchet",
-      "position": "100",
-      "total": 1,
-      "today": 1,
-      "thru": "F",
-      "rounds": [
-        71,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "9600",
-      "name": "Paul Peterson",
-      "position": "101",
-      "total": 1,
-      "today": 1,
-      "thru": "F",
-      "rounds": [
-        71,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "5344444",
-      "name": "Alex Price",
-      "position": "102",
-      "total": 1,
-      "today": 1,
-      "thru": "F",
-      "rounds": [
-        71,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "5548",
-      "name": "Adam Hadwin",
-      "position": "103",
-      "total": 1,
-      "today": 1,
-      "thru": "F",
-      "rounds": [
-        71,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 8000
-    },
-    {
-      "id": "4904295",
-      "name": "Jay Card III",
-      "position": "104",
-      "total": 1,
-      "today": 1,
-      "thru": "F",
-      "rounds": [
-        71,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "9569",
-      "name": "Tyler Duncan",
-      "position": "105",
-      "total": 1,
-      "today": 1,
-      "thru": "F",
-      "rounds": [
-        71,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "4918119",
-      "name": "\u00c9tienne Papineau",
-      "position": "106",
-      "total": 1,
-      "today": 1,
-      "thru": "F",
-      "rounds": [
-        71,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "7083",
-      "name": "K.H. Lee",
-      "position": "107",
-      "total": 1,
-      "today": 1,
-      "thru": "F",
-      "rounds": [
-        71,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
+      "status": "cut",
       "salary": 5000
     },
     {
       "id": "4358083",
       "name": "Patrick Fishburn",
-      "position": "108",
+      "position": "85",
       "total": 1,
-      "today": 1,
+      "today": 0,
       "thru": "F",
       "rounds": [
         71,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "4426186",
-      "name": "Patrick Flavin",
-      "position": "109",
-      "total": 1,
-      "today": 1,
-      "thru": "F",
-      "rounds": [
-        71,
-        null,
+        70,
         null,
         null
       ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "4047",
-      "name": "Ryo Ishikawa",
-      "position": "110",
-      "total": 1,
-      "today": 1,
-      "thru": "F",
-      "rounds": [
-        71,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "10933",
-      "name": "Trevor Cone",
-      "position": "111",
-      "total": 1,
-      "today": 1,
-      "thru": "F",
-      "rounds": [
-        71,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "5139663",
-      "name": "Gordon Sargent",
-      "position": "112",
-      "total": 1,
-      "today": 1,
-      "thru": "F",
-      "rounds": [
-        71,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "5215041",
-      "name": "Wells Williams",
-      "position": "113",
-      "total": 1,
-      "today": 1,
-      "thru": "F",
-      "rounds": [
-        71,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "5482072",
-      "name": "Mesa Falleur",
-      "position": "114",
-      "total": 1,
-      "today": 1,
-      "thru": "F",
-      "rounds": [
-        71,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
+      "status": "cut",
       "salary": 5000
     },
     {
       "id": "4633",
       "name": "Tyson Alexander",
-      "position": "115",
+      "position": "86",
       "total": 1,
-      "today": 1,
+      "today": 0,
       "thru": "F",
       "rounds": [
         71,
-        null,
+        70,
         null,
         null
       ],
-      "status": "active",
+      "status": "cut",
       "salary": 5000
     },
     {
       "id": "4701571",
       "name": "Abel Gallegos",
-      "position": "116",
+      "position": "87",
+      "total": 1,
+      "today": 0,
+      "thru": "F",
+      "rounds": [
+        71,
+        70,
+        null,
+        null
+      ],
+      "status": "cut",
+      "salary": 5000
+    },
+    {
+      "id": "4935264",
+      "name": "Mitchell Meissner",
+      "position": "88",
       "total": 1,
       "today": 1,
       "thru": "F",
       "rounds": [
+        70,
         71,
-        null,
         null,
         null
       ],
-      "status": "active",
+      "status": "cut",
       "salary": 5000
     },
     {
-      "id": "11105",
-      "name": "Kyle Westmoreland",
-      "position": "117",
+      "id": "4832045",
+      "name": "Cameron Tankersley",
+      "position": "89",
       "total": 1,
       "today": 1,
       "thru": "F",
       "rounds": [
+        70,
         71,
-        null,
         null,
         null
       ],
-      "status": "active",
+      "status": "cut",
       "salary": 5000
     },
     {
-      "id": "5482077",
-      "name": "Paul Chang",
-      "position": "118",
+      "id": "5215039",
+      "name": "Luke Clanton",
+      "position": "90",
       "total": 1,
       "today": 1,
       "thru": "F",
       "rounds": [
+        70,
         71,
-        null,
         null,
         null
       ],
-      "status": "active",
+      "status": "cut",
       "salary": 5000
     },
     {
-      "id": "5196947",
-      "name": "Brandon Berry",
-      "position": "119",
+      "id": "5144000",
+      "name": "Ryan Cole",
+      "position": "91",
+      "total": 1,
+      "today": 2,
+      "thru": "F",
+      "rounds": [
+        69,
+        72,
+        null,
+        null
+      ],
+      "status": "cut",
+      "salary": 5000
+    },
+    {
+      "id": "10996",
+      "name": "Will Cannon",
+      "position": "92",
+      "total": 1,
+      "today": 2,
+      "thru": "F",
+      "rounds": [
+        69,
+        72,
+        null,
+        null
+      ],
+      "status": "cut",
+      "salary": 5000
+    },
+    {
+      "id": "4408315",
+      "name": "Vince Whaley",
+      "position": "93",
+      "total": 1,
+      "today": 2,
+      "thru": "F",
+      "rounds": [
+        69,
+        72,
+        null,
+        null
+      ],
+      "status": "cut",
+      "salary": 5000
+    },
+    {
+      "id": "5404309",
+      "name": "Daniel Sv\u00e4rd",
+      "position": "94",
+      "total": 1,
+      "today": 2,
+      "thru": "F",
+      "rounds": [
+        69,
+        72,
+        null,
+        null
+      ],
+      "status": "cut",
+      "salary": 5000
+    },
+    {
+      "id": "5136186",
+      "name": "Nick Gabrelcik",
+      "position": "95",
+      "total": 1,
+      "today": 3,
+      "thru": "F",
+      "rounds": [
+        68,
+        73,
+        null,
+        null
+      ],
+      "status": "cut",
+      "salary": 5000
+    },
+    {
+      "id": "4364735",
+      "name": "Joey Savoie",
+      "position": "96",
+      "total": 1,
+      "today": 3,
+      "thru": "F",
+      "rounds": [
+        68,
+        73,
+        null,
+        null
+      ],
+      "status": "cut",
+      "salary": 5000
+    },
+    {
+      "id": "3980",
+      "name": "Patton Kizzire",
+      "position": "97",
+      "total": 1,
+      "today": 4,
+      "thru": "F",
+      "rounds": [
+        67,
+        74,
+        null,
+        null
+      ],
+      "status": "cut",
+      "salary": 5000
+    },
+    {
+      "id": "4700155",
+      "name": "Sanghun Shin",
+      "position": "98",
+      "total": 1,
+      "today": 4,
+      "thru": "F",
+      "rounds": [
+        67,
+        74,
+        null,
+        null
+      ],
+      "status": "cut",
+      "salary": 5000
+    },
+    {
+      "id": "10138",
+      "name": "Corey Pereira",
+      "position": "99",
+      "total": 2,
+      "today": -1,
+      "thru": "F",
+      "rounds": [
+        73,
+        69,
+        null,
+        null
+      ],
+      "status": "cut",
+      "salary": 5000
+    },
+    {
+      "id": "5044433",
+      "name": "Santiago de la Fuente",
+      "position": "100",
+      "total": 2,
+      "today": 0,
+      "thru": "F",
+      "rounds": [
+        72,
+        70,
+        null,
+        null
+      ],
+      "status": "cut",
+      "salary": 5000
+    },
+    {
+      "id": "5258822",
+      "name": "Owen Stamper",
+      "position": "101",
+      "total": 2,
+      "today": 0,
+      "thru": "F",
+      "rounds": [
+        72,
+        70,
+        null,
+        null
+      ],
+      "status": "cut",
+      "salary": 5000
+    },
+    {
+      "id": "7083",
+      "name": "K.H. Lee",
+      "position": "102",
+      "total": 2,
+      "today": 1,
+      "thru": "F",
+      "rounds": [
+        71,
+        71,
+        null,
+        null
+      ],
+      "status": "cut",
+      "salary": 5000
+    },
+    {
+      "id": "5215041",
+      "name": "Wells Williams",
+      "position": "103",
+      "total": 2,
+      "today": 1,
+      "thru": "F",
+      "rounds": [
+        71,
+        71,
+        null,
+        null
+      ],
+      "status": "cut",
+      "salary": 5000
+    },
+    {
+      "id": "9569",
+      "name": "Tyler Duncan",
+      "position": "104",
+      "total": 2,
+      "today": 1,
+      "thru": "F",
+      "rounds": [
+        71,
+        71,
+        null,
+        null
+      ],
+      "status": "cut",
+      "salary": 5000
+    },
+    {
+      "id": "4699329",
+      "name": "Jesper Svensson",
+      "position": "105",
       "total": 2,
       "today": 2,
       "thru": "F",
       "rounds": [
+        70,
         72,
-        null,
         null,
         null
       ],
-      "status": "active",
+      "status": "cut",
+      "salary": 5000
+    },
+    {
+      "id": "5289820",
+      "name": "Sebastian Moss",
+      "position": "106",
+      "total": 2,
+      "today": 2,
+      "thru": "F",
+      "rounds": [
+        70,
+        72,
+        null,
+        null
+      ],
+      "status": "cut",
+      "salary": 5000
+    },
+    {
+      "id": "4708134",
+      "name": "Quade Cummins",
+      "position": "107",
+      "total": 2,
+      "today": 3,
+      "thru": "F",
+      "rounds": [
+        69,
+        73,
+        null,
+        null
+      ],
+      "status": "cut",
+      "salary": 5000
+    },
+    {
+      "id": "5215038",
+      "name": "Jackson Buchanan",
+      "position": "108",
+      "total": 2,
+      "today": 3,
+      "thru": "F",
+      "rounds": [
+        69,
+        73,
+        null,
+        null
+      ],
+      "status": "cut",
+      "salary": 5000
+    },
+    {
+      "id": "5326067",
+      "name": "Jake Peacock",
+      "position": "109",
+      "total": 2,
+      "today": 4,
+      "thru": "F",
+      "rounds": [
+        68,
+        74,
+        null,
+        null
+      ],
+      "status": "cut",
+      "salary": 5000
+    },
+    {
+      "id": "10195",
+      "name": "Julian Suri",
+      "position": "110",
+      "total": 2,
+      "today": 4,
+      "thru": "F",
+      "rounds": [
+        68,
+        74,
+        null,
+        null
+      ],
+      "status": "cut",
+      "salary": 5000
+    },
+    {
+      "id": "5289828",
+      "name": "Frankie Harris",
+      "position": "111",
+      "total": 3,
+      "today": -3,
+      "thru": "F",
+      "rounds": [
+        76,
+        67,
+        null,
+        null
+      ],
+      "status": "cut",
+      "salary": 5000
+    },
+    {
+      "id": "5482076",
+      "name": "Ethan Tseng",
+      "position": "112",
+      "total": 3,
+      "today": 1,
+      "thru": "F",
+      "rounds": [
+        72,
+        71,
+        null,
+        null
+      ],
+      "status": "cut",
       "salary": 5000
     },
     {
       "id": "5221288",
       "name": "Barend Botha",
+      "position": "113",
+      "total": 3,
+      "today": 1,
+      "thru": "F",
+      "rounds": [
+        72,
+        71,
+        null,
+        null
+      ],
+      "status": "cut",
+      "salary": 5000
+    },
+    {
+      "id": "5145590",
+      "name": "Yusaku Hosono",
+      "position": "114",
+      "total": 3,
+      "today": 1,
+      "thru": "F",
+      "rounds": [
+        72,
+        71,
+        null,
+        null
+      ],
+      "status": "cut",
+      "salary": 5000
+    },
+    {
+      "id": "5139663",
+      "name": "Gordon Sargent",
+      "position": "115",
+      "total": 3,
+      "today": 2,
+      "thru": "F",
+      "rounds": [
+        71,
+        72,
+        null,
+        null
+      ],
+      "status": "cut",
+      "salary": 5000
+    },
+    {
+      "id": "5482074",
+      "name": "Alejandro Alonso",
+      "position": "116",
+      "total": 3,
+      "today": 3,
+      "thru": "F",
+      "rounds": [
+        70,
+        73,
+        null,
+        null
+      ],
+      "status": "cut",
+      "salary": 5000
+    },
+    {
+      "id": "3683",
+      "name": "Rafael Campos",
+      "position": "117",
+      "total": 3,
+      "today": 3,
+      "thru": "F",
+      "rounds": [
+        70,
+        73,
+        null,
+        null
+      ],
+      "status": "cut",
+      "salary": 5000
+    },
+    {
+      "id": "4408318",
+      "name": "Jeffrey Kang",
+      "position": "118",
+      "total": 3,
+      "today": 3,
+      "thru": "F",
+      "rounds": [
+        70,
+        73,
+        null,
+        null
+      ],
+      "status": "cut",
+      "salary": 5000
+    },
+    {
+      "id": "6066",
+      "name": "Luke Guthrie",
+      "position": "119",
+      "total": 4,
+      "today": -1,
+      "thru": "F",
+      "rounds": [
+        75,
+        69,
+        null,
+        null
+      ],
+      "status": "cut",
+      "salary": 5000
+    },
+    {
+      "id": "5350271",
+      "name": "Seungtaek Oh",
       "position": "120",
-      "total": 2,
-      "today": 2,
+      "total": 4,
+      "today": 0,
       "thru": "F",
       "rounds": [
-        72,
-        null,
+        74,
+        70,
         null,
         null
       ],
-      "status": "active",
+      "status": "cut",
       "salary": 5000
     },
     {
-      "id": "16",
-      "name": "Aaron Baddeley",
+      "id": "5154191",
+      "name": "Derek Hitchner",
       "position": "121",
-      "total": 2,
-      "today": 2,
+      "total": 4,
+      "today": 1,
       "thru": "F",
       "rounds": [
-        72,
-        null,
+        73,
+        71,
         null,
         null
       ],
-      "status": "active",
+      "status": "cut",
       "salary": 5000
     },
     {
-      "id": "5960",
-      "name": "Bryan Bigley",
+      "id": "11096",
+      "name": "Mason Andersen",
       "position": "122",
-      "total": 2,
+      "total": 4,
       "today": 2,
       "thru": "F",
       "rounds": [
         72,
-        null,
+        72,
         null,
         null
       ],
-      "status": "active",
+      "status": "cut",
       "salary": 5000
     },
     {
       "id": "6015",
       "name": "Adam Long",
       "position": "123",
-      "total": 2,
+      "total": 4,
       "today": 2,
       "thru": "F",
       "rounds": [
         72,
-        null,
+        72,
         null,
         null
       ],
-      "status": "active",
+      "status": "cut",
       "salary": 5000
     },
     {
       "id": "5076005",
       "name": "Andrew Beckler",
       "position": "124",
-      "total": 2,
+      "total": 4,
       "today": 2,
       "thru": "F",
       "rounds": [
         72,
-        null,
+        72,
         null,
         null
       ],
-      "status": "active",
+      "status": "cut",
       "salary": 5000
     },
     {
-      "id": "5258822",
-      "name": "Owen Stamper",
+      "id": "4426186",
+      "name": "Patrick Flavin",
       "position": "125",
-      "total": 2,
-      "today": 2,
+      "total": 4,
+      "today": 3,
       "thru": "F",
       "rounds": [
-        72,
-        null,
+        71,
+        73,
         null,
         null
       ],
-      "status": "active",
+      "status": "cut",
       "salary": 5000
     },
     {
-      "id": "11387",
-      "name": "Hank Lebioda",
+      "id": "5482072",
+      "name": "Mesa Falleur",
       "position": "126",
-      "total": 2,
-      "today": 2,
+      "total": 4,
+      "today": 3,
       "thru": "F",
       "rounds": [
-        72,
-        null,
+        71,
+        73,
         null,
         null
       ],
-      "status": "active",
+      "status": "cut",
       "salary": 5000
     },
     {
-      "id": "4570136",
-      "name": "Nicolo Galletti",
+      "id": "4844",
+      "name": "Harry Higgs",
       "position": "127",
-      "total": 2,
-      "today": 2,
+      "total": 4,
+      "today": 4,
       "thru": "F",
       "rounds": [
-        72,
-        null,
+        70,
+        74,
         null,
         null
       ],
-      "status": "active",
+      "status": "cut",
       "salary": 5000
     },
     {
-      "id": "11214",
-      "name": "Drew Nesbitt",
+      "id": "769",
+      "name": "Chez Reavie",
       "position": "128",
-      "total": 2,
-      "today": 2,
+      "total": 4,
+      "today": 4,
       "thru": "F",
       "rounds": [
-        72,
-        null,
+        70,
+        74,
         null,
         null
       ],
-      "status": "active",
+      "status": "cut",
       "salary": 5000
     },
     {
-      "id": "5145590",
-      "name": "Yusaku Hosono",
+      "id": "5196948",
+      "name": "Felipe Alvarez",
       "position": "129",
-      "total": 2,
-      "today": 2,
+      "total": 4,
+      "today": 5,
       "thru": "F",
       "rounds": [
-        72,
-        null,
+        69,
+        75,
         null,
         null
       ],
-      "status": "active",
+      "status": "cut",
       "salary": 5000
     },
     {
-      "id": "5044433",
-      "name": "Santiago de la Fuente",
+      "id": "5125010",
+      "name": "Joey Vrzich",
       "position": "130",
-      "total": 2,
-      "today": 2,
+      "total": 4,
+      "today": 6,
       "thru": "F",
       "rounds": [
-        72,
-        null,
+        68,
+        76,
         null,
         null
       ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "5482076",
-      "name": "Ethan Tseng",
-      "position": "131",
-      "total": 2,
-      "today": 2,
-      "thru": "F",
-      "rounds": [
-        72,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "4697379",
-      "name": "Parker Coody",
-      "position": "132",
-      "total": 2,
-      "today": 2,
-      "thru": "F",
-      "rounds": [
-        72,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "11096",
-      "name": "Mason Andersen",
-      "position": "133",
-      "total": 2,
-      "today": 2,
-      "thru": "F",
-      "rounds": [
-        72,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "5147936",
-      "name": "Chad Sewell",
-      "position": "134",
-      "total": 2,
-      "today": 2,
-      "thru": "F",
-      "rounds": [
-        72,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "5293234",
-      "name": "Filip Jakubcik",
-      "position": "135",
-      "total": 2,
-      "today": 2,
-      "thru": "F",
-      "rounds": [
-        72,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "5154191",
-      "name": "Derek Hitchner",
-      "position": "136",
-      "total": 3,
-      "today": 3,
-      "thru": "F",
-      "rounds": [
-        73,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "4426180",
-      "name": "Michael Feagles",
-      "position": "137",
-      "total": 3,
-      "today": 3,
-      "thru": "F",
-      "rounds": [
-        73,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "5113338",
-      "name": "Davis Chatfield",
-      "position": "138",
-      "total": 3,
-      "today": 3,
-      "thru": "F",
-      "rounds": [
-        73,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "5277550",
-      "name": "Robbie Higgins",
-      "position": "139",
-      "total": 3,
-      "today": 3,
-      "thru": "F",
-      "rounds": [
-        73,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "5109769",
-      "name": "Yuta Sugiura",
-      "position": "140",
-      "total": 3,
-      "today": 3,
-      "thru": "F",
-      "rounds": [
-        73,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "5075652",
-      "name": "A.J. Ewart",
-      "position": "141",
-      "total": 3,
-      "today": 3,
-      "thru": "F",
-      "rounds": [
-        73,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "4643749",
-      "name": "Daniel Wetterich",
-      "position": "142",
-      "total": 3,
-      "today": 3,
-      "thru": "F",
-      "rounds": [
-        73,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "10138",
-      "name": "Corey Pereira",
-      "position": "143",
-      "total": 3,
-      "today": 3,
-      "thru": "F",
-      "rounds": [
-        73,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "5216650",
-      "name": "Jake Holbrook",
-      "position": "144",
-      "total": 3,
-      "today": 3,
-      "thru": "F",
-      "rounds": [
-        73,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
+      "status": "cut",
       "salary": 5000
     },
     {
       "id": "3449",
       "name": "Chris Kirk",
-      "position": "145",
+      "position": "157",
       "total": 4,
-      "today": 4,
+      "today": 0,
       "thru": "F",
       "rounds": [
         74,
-        null,
+        70,
         null,
         null
       ],
-      "status": "active",
+      "status": "cut",
       "salary": 8500
     },
     {
-      "id": "10411",
-      "name": "Esteban Jaramillo",
-      "position": "146",
-      "total": 4,
-      "today": 4,
-      "thru": "F",
-      "rounds": [
-        74,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "5573",
-      "name": "Henrik Norlander",
-      "position": "147",
-      "total": 4,
-      "today": 4,
-      "thru": "F",
-      "rounds": [
-        74,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "5350271",
-      "name": "Seungtaek Oh",
-      "position": "148",
-      "total": 4,
-      "today": 4,
-      "thru": "F",
-      "rounds": [
-        74,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "10863",
-      "name": "Cam Davis",
-      "position": "149",
-      "total": 4,
-      "today": 4,
-      "thru": "F",
-      "rounds": [
-        74,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 9000
-    },
-    {
-      "id": "6066",
-      "name": "Luke Guthrie",
-      "position": "150",
+      "id": "4643749",
+      "name": "Daniel Wetterich",
+      "position": "131",
       "total": 5,
-      "today": 5,
+      "today": 2,
       "thru": "F",
       "rounds": [
-        75,
-        null,
+        73,
+        72,
         null,
         null
       ],
-      "status": "active",
+      "status": "cut",
       "salary": 5000
     },
     {
-      "id": "7158",
-      "name": "Zack Fischer",
-      "position": "151",
-      "total": 6,
-      "today": 6,
+      "id": "4426180",
+      "name": "Michael Feagles",
+      "position": "132",
+      "total": 5,
+      "today": 2,
       "thru": "F",
       "rounds": [
-        76,
-        null,
+        73,
+        72,
         null,
         null
       ],
-      "status": "active",
+      "status": "cut",
       "salary": 5000
     },
     {
-      "id": "5209442",
-      "name": "Neal Shipley",
-      "position": "152",
-      "total": 6,
-      "today": 6,
+      "id": "16",
+      "name": "Aaron Baddeley",
+      "position": "133",
+      "total": 5,
+      "today": 3,
       "thru": "F",
       "rounds": [
-        76,
-        null,
+        72,
+        73,
         null,
         null
       ],
-      "status": "active",
+      "status": "cut",
       "salary": 5000
     },
     {
-      "id": "4683800",
-      "name": "James Nicholas",
-      "position": "153",
-      "total": 6,
-      "today": 6,
+      "id": "4904295",
+      "name": "Jay Card III",
+      "position": "134",
+      "total": 5,
+      "today": 4,
       "thru": "F",
       "rounds": [
-        76,
-        null,
+        71,
+        74,
         null,
         null
       ],
-      "status": "active",
+      "status": "cut",
       "salary": 5000
     },
     {
-      "id": "5027435",
-      "name": "Blaine Hale Jr.",
-      "position": "154",
-      "total": 6,
+      "id": "5070143",
+      "name": "Christiaan Maas",
+      "position": "135",
+      "total": 5,
       "today": 6,
       "thru": "F",
       "rounds": [
+        69,
         76,
-        null,
         null,
         null
       ],
-      "status": "active",
+      "status": "cut",
       "salary": 5000
     },
     {
-      "id": "5289828",
-      "name": "Frankie Harris",
-      "position": "155",
-      "total": 6,
-      "today": 6,
+      "id": "5223194",
+      "name": "Jack Lundin",
+      "position": "136",
+      "total": 5,
+      "today": 7,
       "thru": "F",
       "rounds": [
-        76,
-        null,
+        68,
+        77,
         null,
         null
       ],
-      "status": "active",
+      "status": "cut",
       "salary": 5000
     },
     {
       "id": "5078202",
       "name": "Nathan Petronzio",
-      "position": "156",
+      "position": "137",
+      "total": 6,
+      "today": -1,
+      "thru": "F",
+      "rounds": [
+        77,
+        69,
+        null,
+        null
+      ],
+      "status": "cut",
+      "salary": 5000
+    },
+    {
+      "id": "5216650",
+      "name": "Jake Holbrook",
+      "position": "138",
+      "total": 6,
+      "today": 3,
+      "thru": "F",
+      "rounds": [
+        73,
+        73,
+        null,
+        null
+      ],
+      "status": "cut",
+      "salary": 5000
+    },
+    {
+      "id": "5113338",
+      "name": "Davis Chatfield",
+      "position": "139",
+      "total": 6,
+      "today": 3,
+      "thru": "F",
+      "rounds": [
+        73,
+        73,
+        null,
+        null
+      ],
+      "status": "cut",
+      "salary": 5000
+    },
+    {
+      "id": "4697379",
+      "name": "Parker Coody",
+      "position": "140",
+      "total": 6,
+      "today": 4,
+      "thru": "F",
+      "rounds": [
+        72,
+        74,
+        null,
+        null
+      ],
+      "status": "cut",
+      "salary": 5000
+    },
+    {
+      "id": "5344444",
+      "name": "Alex Price",
+      "position": "141",
+      "total": 6,
+      "today": 5,
+      "thru": "F",
+      "rounds": [
+        71,
+        75,
+        null,
+        null
+      ],
+      "status": "cut",
+      "salary": 5000
+    },
+    {
+      "id": "4870467",
+      "name": "Chris Korte",
+      "position": "142",
+      "total": 6,
+      "today": 10,
+      "thru": "F",
+      "rounds": [
+        66,
+        80,
+        null,
+        null
+      ],
+      "status": "cut",
+      "salary": 5000
+    },
+    {
+      "id": "5209442",
+      "name": "Neal Shipley",
+      "position": "158",
+      "total": 6,
+      "today": 0,
+      "thru": "F",
+      "rounds": [
+        76,
+        70,
+        null,
+        null
+      ],
+      "status": "cut",
+      "salary": 5000
+    },
+    {
+      "id": "4683800",
+      "name": "James Nicholas",
+      "position": "143",
+      "total": 7,
+      "today": 1,
+      "thru": "F",
+      "rounds": [
+        76,
+        71,
+        null,
+        null
+      ],
+      "status": "cut",
+      "salary": 5000
+    },
+    {
+      "id": "5573",
+      "name": "Henrik Norlander",
+      "position": "144",
+      "total": 7,
+      "today": 3,
+      "thru": "F",
+      "rounds": [
+        74,
+        73,
+        null,
+        null
+      ],
+      "status": "cut",
+      "salary": 5000
+    },
+    {
+      "id": "5277550",
+      "name": "Robbie Higgins",
+      "position": "145",
+      "total": 7,
+      "today": 4,
+      "thru": "F",
+      "rounds": [
+        73,
+        74,
+        null,
+        null
+      ],
+      "status": "cut",
+      "salary": 5000
+    },
+    {
+      "id": "5960",
+      "name": "Bryan Bigley",
+      "position": "146",
+      "total": 7,
+      "today": 5,
+      "thru": "F",
+      "rounds": [
+        72,
+        75,
+        null,
+        null
+      ],
+      "status": "cut",
+      "salary": 5000
+    },
+    {
+      "id": "4358081",
+      "name": "Alejandro Tosti",
+      "position": "147",
+      "total": 7,
+      "today": 6,
+      "thru": "F",
+      "rounds": [
+        71,
+        76,
+        null,
+        null
+      ],
+      "status": "cut",
+      "salary": 5000
+    },
+    {
+      "id": "4267",
+      "name": "S.Y. Noh",
+      "position": "159",
       "total": 7,
       "today": 7,
       "thru": "F",
+      "rounds": [
+        70,
+        77,
+        null,
+        null
+      ],
+      "status": "cut",
+      "salary": 5000
+    },
+    {
+      "id": "10577",
+      "name": "Aaron Wise",
+      "position": "161",
+      "total": 7,
+      "today": null,
+      "thru": "--",
       "rounds": [
         77,
         null,
         null,
         null
       ],
-      "status": "active",
+      "status": "cut",
+      "salary": 5000
+    },
+    {
+      "id": "10411",
+      "name": "Esteban Jaramillo",
+      "position": "148",
+      "total": 8,
+      "today": 4,
+      "thru": "F",
+      "rounds": [
+        74,
+        74,
+        null,
+        null
+      ],
+      "status": "cut",
+      "salary": 5000
+    },
+    {
+      "id": "5174454",
+      "name": "Ford Clegg",
+      "position": "149",
+      "total": 8,
+      "today": 9,
+      "thru": "F",
+      "rounds": [
+        69,
+        79,
+        null,
+        null
+      ],
+      "status": "cut",
+      "salary": 5000
+    },
+    {
+      "id": "7158",
+      "name": "Zack Fischer",
+      "position": "150",
+      "total": 10,
+      "today": 4,
+      "thru": "F",
+      "rounds": [
+        76,
+        74,
+        null,
+        null
+      ],
+      "status": "cut",
+      "salary": 5000
+    },
+    {
+      "id": "5196947",
+      "name": "Brandon Berry",
+      "position": "151",
+      "total": 10,
+      "today": 8,
+      "thru": "F",
+      "rounds": [
+        72,
+        78,
+        null,
+        null
+      ],
+      "status": "cut",
+      "salary": 5000
+    },
+    {
+      "id": "5027435",
+      "name": "Blaine Hale Jr.",
+      "position": "152",
+      "total": 11,
+      "today": 5,
+      "thru": "F",
+      "rounds": [
+        76,
+        75,
+        null,
+        null
+      ],
+      "status": "cut",
+      "salary": 5000
+    },
+    {
+      "id": "5109769",
+      "name": "Yuta Sugiura",
+      "position": "153",
+      "total": 11,
+      "today": 8,
+      "thru": "F",
+      "rounds": [
+        73,
+        78,
+        null,
+        null
+      ],
+      "status": "cut",
       "salary": 5000
     },
     {
       "id": "6734",
       "name": "Sanghee Lee",
-      "position": "157",
-      "total": 8,
-      "today": 8,
+      "position": "154",
+      "total": 12,
+      "today": 4,
       "thru": "F",
       "rounds": [
         78,
-        null,
-        null,
-        null
-      ],
-      "status": "active",
-      "salary": 5000
-    },
-    {
-      "id": "5482070",
-      "name": "Ethan Evans",
-      "position": "158",
-      "total": 8,
-      "today": 8,
-      "thru": "F",
-      "rounds": [
-        78,
-        null,
+        74,
         null,
         null
       ],
-      "status": "active",
+      "status": "cut",
       "salary": 5000
     },
     {
       "id": "5191436",
       "name": "Mark Goetz",
-      "position": "159",
-      "total": 8,
-      "today": 8,
+      "position": "155",
+      "total": 14,
+      "today": 6,
       "thru": "F",
       "rounds": [
         78,
-        null,
+        76,
         null,
         null
       ],
-      "status": "active",
+      "status": "cut",
+      "salary": 5000
+    },
+    {
+      "id": "5482070",
+      "name": "Ethan Evans",
+      "position": "156",
+      "total": 14,
+      "today": 6,
+      "thru": "F",
+      "rounds": [
+        78,
+        76,
+        null,
+        null
+      ],
+      "status": "cut",
       "salary": 5000
     }
   ]
